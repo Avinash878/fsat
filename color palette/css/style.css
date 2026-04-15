@@ -1,0 +1,54 @@
+:root {
+  --palette-primary: #007acc;
+  --palette-secondary: #ff6f61;
+  --palette-accent: #ffd166;
+  --palette-surface: #ffffff;
+  --palette-background: #f0f0f0;
+  --palette-text: #333333;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--palette-background);
+  color: var(--palette-text);
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  color: var(--palette-primary);
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.palette-item {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  background: var(--palette-surface);
+}
+
+.palette-swatch {
+  height: 96px;
+}
+
+.palette-label {
+  padding: 12px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.palette-chip {
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: #f4f4f4;
+  color: #333;
+  font-size: 0.85rem;
+}
